@@ -1,0 +1,11 @@
+Container Packaging Box Solution Project
+
+Designed and implemented a container packaging solution to optimize space utilization and reduce shipping costs.
+
+Developed logic for box dimension calculation, weight validation, and container capacity planning ensuring compliance with logistics constraints.
+
+Integrated solution with warehouse management system (WMS) for automated cartonization and packing suggestions.
+
+Improved operational efficiency by reducing manual packing errors and achieving better pallet/container fill rates.
+
+Delivered a scalable, configurable module supporting multiple packaging rules, SKU combinations, and international order types.
